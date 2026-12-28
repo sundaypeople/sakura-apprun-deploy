@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.0.10](https://github.com/sundaypeople/sakura-apprun-deploy/compare/v0.0.9...v0.0.10) - 2026-12-28
+
+- update version 0.0.9 by @sundaypeople in https://github.com/sundaypeople/sakura-apprun-deploy/pull/68
+- Bump the dependencies group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/55
+- Bump the devdependencies group across 1 directory with 8 updates by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/73
+- Bump vite from 8.3.4 to 8.4.6 by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/74
+- Bump browserslist from 4.28.6 to 4.30.0 by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/75
+- Bump js-yaml from 5.2.1 to 5.4.1 by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/76
+- Bump undici from 6.27.0 to 6.29.2 by @dependabot[bot] in https://github.com/sundaypeople/sakura-apprun-deploy/pull/77
+- update actions node version by @sundaypeople in https://github.com/sundaypeople/sakura-apprun-deploy/pull/78
+
 ## [v0.0.9](https://github.com/sundaypeople/sakura-apprun-deploy/compare/v0.0.8...v0.0.9) - 2026-08-03
 
 - Update Apprun deploy action version to v0.0.8 by @sundaypeople in https://github.com/sundaypeople/sakura-apprun-deploy/pull/63
